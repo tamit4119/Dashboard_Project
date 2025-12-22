@@ -16,28 +16,34 @@
     <main>
         <section class="left">
             <div class="profile">
-                <img src="multimedia/man.jpg" alt="profile pic">
-                <p>John Doe</p>
+                <div class="profile-img">
+                    <img src="multimedia/man.jpg" alt="profile pic">
+                </div>
+                <div>
+                    <p>John Doe</p>
+                </div>
             </div>
-            <div class="nav">
-                <i class="fa-solid fa-list-ul"></i>
-                <a href="#board">Dashboard</a>
-            </div>
-            <div class="nav">
-                <i class="fa-solid fa-tags"></i>
-                <a href="#data">Data</a>
-            </div>
-            <div class="nav">
-                <i class="fa-solid fa-user"></i>
-                <a href="#user">User</a>
-            </div>
-            <div class="nav">
-                <i class="fa-solid fa-calendar-days"></i>
-                <a href="#schedule">Schedule</a>
-            </div>
-            <div class="nav">
-                <i class="fa-solid fa-address-card"></i>
-                <a href="#contact">Contact</a>
+            <div class="navbar">
+                <div class="nav">
+                    <i class="fa-solid fa-list-ul"></i>
+                    <a href="#board">Dashboard</a>
+                </div>
+                <div class="nav">
+                    <i class="fa-solid fa-tags"></i>
+                    <a href="#data">Data</a>
+                </div>
+                <div class="nav">
+                    <i class="fa-solid fa-user"></i>
+                    <a href="#user">User</a>
+                </div>
+                <div class="nav">
+                    <i class="fa-solid fa-calendar-days"></i>
+                    <a href="#schedule">Schedule</a>
+                </div>
+                <div class="nav">
+                    <i class="fa-solid fa-address-card"></i>
+                    <a href="#contact">Contact</a>
+                </div>
             </div>
         </section>
         <section class="right">
@@ -81,8 +87,8 @@
                 </div>
             </article>
             <article id="user">
+                <h2>User Interactions</h2>
                 <table>
-                    <h2>User Interactions</h2>
                     <thead>
                         <tr>
                             <th>Month</th>
@@ -169,7 +175,7 @@
                             <input type="text" name="name" placeholder="Your Name" required><br>
                             <input type="email" name="email" placeholder="Your Email" required><br>
                             <textarea name="message" placeholder="Your Feedback" required></textarea><br>
-                            <button type="submit">Submit</button>
+                            <input type="submit" value="Submit">
                         </form>
                     </div>
                 </div>
